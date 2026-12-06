@@ -1,30 +1,25 @@
-#  Greatness Portfolio Website
+# Greatness — Software Engineer Portfolio
 
-A modern and mobile-responsive portfolio website built with pure HTML and CSS.
-
-This portfolio was designed for **Greatness** and features a clean UI, responsive layout, smooth navigation, and modern styling — without using any images.
+A modern, mobile-responsive software engineering portfolio built with semantic HTML, CSS, and interactive JavaScript in a dark obsidian and crimson aesthetic.
 
 ---
 
-#  Features
+## Highlights
 
-- Responsive design for mobile and desktop
-- Modern dark-themed UI
-- Sticky navigation bar
-- Hero section
-- About section
-- Skills section
-- Projects section
-- Contact section
-- Smooth scrolling
-- Clean and beginner-friendly code
+- **Software Engineer Profile**: Full-stack, database, and cross-platform mobile capabilities (`Python`, `Django`, `Flutter`, `PostgreSQL`, `SQL`, `Git`, `GitHub`, `HTML5`, `CSS3`, `JavaScript`)
+- **Featured Work**: Showcases **DoxaTechHub** (`doxatechhub.com`) with an interactive project inspection modal
+- **Interactive UI**: Live 3D particle orbit canvas (`orbit.fx`), toggleable `whoami.json` profile view, `⌘K` / `Ctrl+K` command palette, stack category filtering, and pointer spotlight cards
+- **Responsive Design**: Fluid multi-column grids adapting across desktop, tablet, and mobile viewports
 
 ---
 
-#  Project Structure
+## Project Structure
 
-```bash
-project-folder/
+```text
+My-first-project/
 │
+├── assets/
+│   └── doxatechhub-preview.jpg
 ├── index.html
 └── README.md
+```
