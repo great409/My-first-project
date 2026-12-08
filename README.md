@@ -19,7 +19,9 @@ A modern, mobile-responsive software engineering portfolio built with semantic H
 My-first-project/
 │
 ├── assets/
-│   └── doxatechhub-preview.jpg
+│   ├── ava-blog-preview.jpg
+│   ├── doxatechhub-preview.jpg
+│   └── portfolio-preview.jpg
 ├── index.html
 └── README.md
 ```

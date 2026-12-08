@@ -1074,6 +1074,10 @@
       transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
+    .project-thumb.center-crop {
+      object-position: center center;
+    }
+
     .project-card:hover .project-thumb {
       transform: scale(1.05);
     }
@@ -2310,26 +2314,73 @@
             </div>
           </article>
 
-          <!-- PROJECT 2: PORTFOLIO -->
-          <article class="spotlight-card project-card" data-project="portfolio" tabindex="0" role="button" aria-label="Inspect Portfolio Website">
-            <div class="project-preview">
-              <div class="wireframe-box">
-                <div class="wf-bar">
-                  <div class="wf-dots"><i></i><i></i><i></i></div>
-                  <div class="wf-pill"></div>
+          <!-- PROJECT 2: AVA BLOG NEWS -->
+          <article class="spotlight-card project-card" data-project="avablog" tabindex="0" role="button" aria-label="Inspect Ava Blog News">
+            <div class="project-preview has-image" style="background:#08080a;">
+              <img
+                src="assets/ava-blog-preview.jpg"
+                alt="Ava Blog News editorial web platform preview"
+                class="project-thumb center-crop"
+              />
+              <a
+                href="https://ava-blog-news.vercel.app"
+                target="_blank"
+                rel="noreferrer"
+                class="project-live-badge"
+                onclick="event.stopPropagation();"
+                aria-label="Visit ava-blog-news.vercel.app"
+              >
+                ava-blog-news ↗
+              </a>
+            </div>
+            <div class="project-body">
+              <span class="project-meta">&gt; project_02 · live</span>
+              <h3>Ava Blog News</h3>
+              <p>
+                An editorial blog and news web application deployed on Vercel, designed for clean story browsing and responsive reading across screens.
+              </p>
+              <div class="project-footer">
+                <div class="skill-tags" style="padding:0;">
+                  <span class="tag-chip">Editorial UI</span>
+                  <span class="tag-chip">Web App</span>
                 </div>
-                <div class="wf-hero-split">
-                  <div class="wf-lines">
-                    <div class="wf-line accent"></div>
-                    <div class="wf-line"></div>
-                    <div class="wf-line short"></div>
-                  </div>
-                  <div class="wf-block"></div>
+                <div class="project-actions">
+                  <a
+                    href="https://ava-blog-news.vercel.app"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="project-ext-link"
+                    onclick="event.stopPropagation();"
+                  >
+                    Live ↗
+                  </a>
+                  <span class="project-inspect">Inspect →</span>
                 </div>
               </div>
             </div>
+          </article>
+
+          <!-- PROJECT 3: PORTFOLIO -->
+          <article class="spotlight-card project-card" data-project="portfolio" tabindex="0" role="button" aria-label="Inspect Portfolio Website">
+            <div class="project-preview has-image" style="background:#08080a;">
+              <img
+                src="assets/portfolio-preview.jpg"
+                alt="Portfolio Website obsidian and crimson interface preview"
+                class="project-thumb center-crop"
+              />
+              <a
+                href="https://my-first-project-lilac-two.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+                class="project-live-badge"
+                onclick="event.stopPropagation();"
+                aria-label="Visit live portfolio website"
+              >
+                vercel.app ↗
+              </a>
+            </div>
             <div class="project-body">
-              <span class="project-meta">&gt; project_02</span>
+              <span class="project-meta">&gt; project_03 · live</span>
               <h3>Portfolio Website</h3>
               <p>
                 A modern animated developer portfolio featuring smooth scroll reveals, interactive command search, and crisp dark aesthetics.
@@ -2340,42 +2391,18 @@
                   <span class="tag-chip">CSS3</span>
                   <span class="tag-chip">JS</span>
                 </div>
-                <span class="project-inspect">Inspect →</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- PROJECT 3: LANDING PAGE -->
-          <article class="spotlight-card project-card" data-project="landing" tabindex="0" role="button" aria-label="Inspect Landing Page">
-            <div class="project-preview">
-              <div class="wireframe-box">
-                <div class="wf-bar">
-                  <div class="wf-dots"><i></i><i></i><i></i></div>
-                  <div class="wf-pill"></div>
+                <div class="project-actions">
+                  <a
+                    href="https://my-first-project-lilac-two.vercel.app/"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="project-ext-link"
+                    onclick="event.stopPropagation();"
+                  >
+                    Live ↗
+                  </a>
+                  <span class="project-inspect">Inspect →</span>
                 </div>
-                <div class="wf-center">
-                  <div class="wf-line accent" style="width: 30%;"></div>
-                  <div class="wf-line" style="width: 72%;"></div>
-                  <div class="wf-line short" style="width: 52%;"></div>
-                  <div class="wf-cta-row">
-                    <div class="wf-btn"></div>
-                    <div class="wf-btn ghost"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="project-body">
-              <span class="project-meta">&gt; project_03</span>
-              <h3>Landing Page</h3>
-              <p>
-                High-contrast responsive product landing page engineered with clean visual hierarchy, bold call-to-actions, and tactile motion.
-              </p>
-              <div class="project-footer">
-                <div class="skill-tags" style="padding:0;">
-                  <span class="tag-chip">Responsive</span>
-                  <span class="tag-chip">UI/UX</span>
-                </div>
-                <span class="project-inspect">Inspect →</span>
               </div>
             </div>
           </article>
@@ -2396,35 +2423,26 @@
               <span class="eyebrow-terminal" style="margin-bottom:10px;">&gt; contact</span>
               <h2 class="section-heading" style="margin-bottom:12px;">Let's build something amazing together.</h2>
               <p style="color: var(--text-secondary); font-size: 15px;">
-                Looking to collaborate on a Python/Django backend, Flutter app, or full-stack web platform? Reach out directly by email or connect across platforms.
+                Looking to collaborate on a Python/Django backend, Flutter app, or full-stack web platform? Reach out directly by email or explore my code on GitHub.
               </p>
             </div>
 
             <div class="email-copy-bar">
-              <code><span>$</span>greatness@example.com</code>
+              <code><span>$</span>bankoleesther39@gmail.com</code>
               <button class="copy-btn" id="copyEmailBtn" type="button">
                 <i class="fa-regular fa-copy"></i> Copy
               </button>
             </div>
 
             <div>
-              <a href="mailto:greatness@example.com" class="btn btn-primary">
+              <a href="mailto:bankoleesther39@gmail.com" class="btn btn-primary">
                 Send Email <span class="arrow">→</span>
               </a>
             </div>
 
             <div class="socials-row">
-              <a href="https://github.com" target="_blank" rel="noreferrer" class="social-pill" aria-label="GitHub">
+              <a href="https://github.com/great409" target="_blank" rel="noreferrer" class="social-pill" aria-label="GitHub">
                 <i class="fa-brands fa-github"></i> GitHub
-              </a>
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="social-pill" aria-label="LinkedIn">
-                <i class="fa-brands fa-linkedin"></i> LinkedIn
-              </a>
-              <a href="https://instagram.com" target="_blank" rel="noreferrer" class="social-pill" aria-label="Instagram">
-                <i class="fa-brands fa-instagram"></i> Instagram
-              </a>
-              <a href="https://twitter.com" target="_blank" rel="noreferrer" class="social-pill" aria-label="Twitter">
-                <i class="fa-brands fa-x-twitter"></i> Twitter
               </a>
             </div>
           </div>
@@ -2816,7 +2834,7 @@
 
     /* COPY EMAIL */
     function copyEmail() {
-      const email = 'greatness@example.com';
+      const email = 'bankoleesther39@gmail.com';
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(email).then(() => showToast(`copied ${email} to clipboard`));
       } else {
@@ -2838,7 +2856,7 @@
       const subject = document.getElementById('projectTopic').value.trim();
       const brief = document.getElementById('projectBrief').value.trim();
       const body = encodeURIComponent(`Hi Greatness,\n\n${brief}\n\n— ${name}`);
-      window.location.href = `mailto:greatness@example.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+      window.location.href = `mailto:bankoleesther39@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
       showToast('launching default mail client');
     });
 
@@ -2874,10 +2892,24 @@
           'Mobile-first navigation with progress tracking across modules and units'
         ],
         image: 'assets/doxatechhub-preview.jpg',
-        url: 'https://doxatechhub.com'
+        url: 'https://doxatechhub.com',
+        visitLabel: 'Visit doxatechhub.com'
+      },
+      avablog: {
+        code: '> project_02 · ava-blog-news',
+        title: 'Ava Blog News',
+        desc: 'An editorial blog and news web application deployed on Vercel at ava-blog-news.vercel.app, built for structured story browsing and responsive reading.',
+        specs: [
+          'Editorial news & article layout hosted on Vercel',
+          'Responsive typography and card-based story browsing across viewports',
+          'Direct live deployment accessible at ava-blog-news.vercel.app'
+        ],
+        image: 'assets/ava-blog-preview.jpg',
+        url: 'https://ava-blog-news.vercel.app',
+        visitLabel: 'Visit Ava Blog News'
       },
       portfolio: {
-        code: '> project_02',
+        code: '> project_03 · vercel.app',
         title: 'Portfolio Website',
         desc: 'A modern animated software engineering portfolio featuring smooth scroll reveals, interactive command palette navigation, and dark obsidian styling.',
         specs: [
@@ -2885,18 +2917,9 @@
           'Keyboard-accessible command palette (⌘K / Ctrl+K) and stack filters',
           'Responsive grid breakpoints across desktop, tablet, and mobile'
         ],
-        layout: 'split'
-      },
-      landing: {
-        code: '> project_03',
-        title: 'Landing Page',
-        desc: 'A responsive product landing page engineered with clean UI hierarchy, bold typographic rhythm, and purposeful hover animations.',
-        specs: [
-          'Centered high-conversion hero section with dual action triggers',
-          'Clean CSS3 transitions and mobile-first responsive scaling',
-          'Lightweight zero-dependency architecture for instant page loads'
-        ],
-        layout: 'center'
+        image: 'assets/portfolio-preview.jpg',
+        url: 'https://my-first-project-lilac-two.vercel.app/',
+        visitLabel: 'Visit Live Portfolio'
       }
     };
 
@@ -2953,6 +2976,7 @@
       if (data.url) {
         modalActionsRow.style.display = 'flex';
         modalVisitLink.href = data.url;
+        modalVisitLink.innerHTML = `${data.visitLabel || 'Visit Live Site'} <span class="arrow">→</span>`;
       } else {
         modalActionsRow.style.display = 'none';
       }
@@ -2999,8 +3023,11 @@
       { label: 'Jump to: Contact & Email', icon: 'fa-paper-plane', tag: '#contact', action: () => scrollToSection('#contact') },
       { label: 'Inspect: DoxaTechHub (doxatechhub.com)', icon: 'fa-rocket', tag: 'project_01', action: () => openProjectModal('doxatechhub') },
       { label: 'Visit Live: doxatechhub.com', icon: 'fa-arrow-up-right-from-square', tag: 'external', action: () => window.open('https://doxatechhub.com', '_blank', 'noreferrer') },
-      { label: 'Inspect: Portfolio Website', icon: 'fa-folder-open', tag: 'project_02', action: () => openProjectModal('portfolio') },
-      { label: 'Inspect: Landing Page', icon: 'fa-folder-open', tag: 'project_03', action: () => openProjectModal('landing') },
+      { label: 'Inspect: Ava Blog News (Vercel)', icon: 'fa-newspaper', tag: 'project_02', action: () => openProjectModal('avablog') },
+      { label: 'Visit Live: ava-blog-news.vercel.app', icon: 'fa-arrow-up-right-from-square', tag: 'external', action: () => window.open('https://ava-blog-news.vercel.app', '_blank', 'noreferrer') },
+      { label: 'Inspect: Portfolio Website', icon: 'fa-folder-open', tag: 'project_03', action: () => openProjectModal('portfolio') },
+      { label: 'Visit Live: Portfolio Website (Vercel)', icon: 'fa-arrow-up-right-from-square', tag: 'external', action: () => window.open('https://my-first-project-lilac-two.vercel.app/', '_blank', 'noreferrer') },
+      { label: 'Visit GitHub: @great409', icon: 'fa-brands fa-github', tag: 'github', action: () => window.open('https://github.com/great409', '_blank', 'noreferrer') },
       { label: 'Action: Copy Email Address', icon: 'fa-copy', tag: 'clipboard', action: copyEmail },
       {
         label: 'Toggle: Ambient Spotlight & Scanlines',
@@ -3035,7 +3062,7 @@
         .map(
           (c, i) => `
           <button class="cmd-item ${i === selectedCmdIdx ? 'selected' : ''}" data-idx="${i}" type="button">
-            <span class="cmd-item-left"><i class="fa-solid ${c.icon}"></i>${c.label}</span>
+            <span class="cmd-item-left"><i class="${c.icon.includes(' ') ? c.icon : 'fa-solid ' + c.icon}"></i>${c.label}</span>
             <span class="cmd-item-tag">${c.tag}</span>
           </button>`
         )
